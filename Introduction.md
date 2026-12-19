@@ -1,6 +1,6 @@
-#what is cloud
-##Types of cloud
-###Cloud learning
+# what is cloud
+## Types of cloud
+### Cloud learning
 
 '''
 welcome to cloud learning
